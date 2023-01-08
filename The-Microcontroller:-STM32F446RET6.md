@@ -1,5 +1,3 @@
-# The Microcontroller: STM32F446RET6
-
 I chose this microcontroller as it was readily available at the time I was working on this project. It is more than capable of handling all the needs of this module. I allocated all but 3 pins to relevant Sensors, Buses or External Interrupts so there is little margin for adding additional features on this model.
 
 ## Data Sheets and Reference Manuals
