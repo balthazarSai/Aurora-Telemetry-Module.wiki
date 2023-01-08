@@ -9,4 +9,4 @@ Once the initial version of the software is completed I will upload it on the re
 ## Wiki Pages
 | Version       | Hardware | Software       |
 | ------------- |:-------------:|:-------------:|
-| AURORA V1     |               |      |
+| AURORA V1     |  <a href="https://github.com/balthazarSai/Aurora-Telemetry-Module/wiki/AURORA-VERSION-1-HARWARE">Hardware V1</a>          |      |
